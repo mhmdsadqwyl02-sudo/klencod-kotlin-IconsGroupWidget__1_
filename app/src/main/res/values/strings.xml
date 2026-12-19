@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ويدجت الأيقونات</string>
+
+    <string name="widget_grid_label">مجموعة الأيقونات</string>
+    <string name="widget_grid_desc">شبكة تطبيقات قابلة للتخصيص: الحجم، الموضع، الترتيب والمجلدات.</string>
+    <string name="widget_folder_label">مجلد تطبيقات</string>
+    <string name="widget_folder_desc">مجلد يعرض تطبيقاته في نافذة منبثقة عند الضغط.</string>
+    <string name="empty_hint">اضغط مطولاً على الويدجت ثم «إعدادات الويدجت» لإضافة تطبيقات</string>
+
+    <!-- القائمة الرئيسية (مثل الفيديو) -->
+    <string name="menu_title">مجموعة الأيقونات</string>
+    <string name="add_app">إضافة تطبيق</string>
+    <string name="options">خيارات</string>
+    <string name="adv_move">تحريك متقدم</string>
+    <string name="order">ترتيب وحذف</string>
+    <string name="clear_all">إزالة كل الأيقونات</string>
+    <string name="done">تم</string>
+
+    <!-- الخيارات -->
+    <string name="size">الحجم</string>
+    <string name="columns">عدد الأعمدة</string>
+    <string name="spacing">التباعد</string>
+    <string name="bg_opacity">شفافية الخلفية</string>
+    <string name="show_labels">إظهار أسماء التطبيقات</string>
+
+    <!-- التحريك المتقدم -->
+    <string name="side_direction">اتجاه الجانب</string>
+    <string name="left">اليسار</string>
+    <string name="right">اليمين</string>
+    <string name="top">في الأعلى</string>
+    <string name="bottom">في الأسفل</string>
+
+    <!-- اختيار التطبيقات -->
+    <string name="pick_title">إضافة تطبيق</string>
+    <string name="search">بحث</string>
+    <string name="add_n">إضافة (%1$d)</string>
+    <string name="make_folder">إنشاء مجلد</string>
+    <string name="folder_name">اسم المجلد</string>
+    <string name="folder_default">مجلد</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="empty_folder">لا توجد تطبيقات</string>
+
+    <!-- الشاشة الرئيسية -->
+    <string name="main_title">ويدجت الأيقونات</string>
+    <string name="main_steps">١. اضغط ＋ في صفحة «الأدوات» لإضافة ويدجت (أو اضغط مطولاً على الشاشة الرئيسية ثم ويدجت).\n٢. اضغط على بطاقة الويدجت لفتح إعداداته، ومن ⋮ افتح «إعدادات النافذة المنبثقة».\n٣. داخل المجلد: مربع ＋ لإضافة تطبيقات، وضغطة مطولة على أيقونة لتعديل اسمها أو إزالتها.\n٤. صفحة Island: فعّل إذن الوصولية ثم «تفعيل Island Folder» وعدّل نمط الكبسولة والمجلد.</string>
+
+    <!-- واجهة التطبيق + Island -->
+    <string name="tab_tools">الأدوات</string>
+    <string name="tab_templates">قالب</string>
+    <string name="tab_shortcuts">الاختصارات</string>
+    <string name="tab_island">Island</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="island_folder">مجلد Island</string>
+    <string name="widget_on_home">ويدجت على الشاشة الرئيسية</string>
+    <string name="widget_settings">إعدادات الويدجت</string>
+    <string name="popup_settings">إعدادات النافذة المنبثقة</string>
+    <string name="no_widgets_hint">لا توجد ويدجتات على الشاشة الرئيسية بعد. اضغط ＋ لإضافة ويدجت.</string>
+    <string name="pin_unsupported">اللانشر لا يدعم الإضافة من التطبيق. أضف الويدجت يدوياً: اضغط مطولاً على الشاشة الرئيسية ثم ويدجت.</string>
+    <string name="how_to_use">طريقة الاستخدام</string>
+    <string name="rename">تعديل الاسم</string>
+    <string name="remove_icon">إزالة الأيقونة</string>
+    <string name="permissions">الأذونات</string>
+    <string name="accessibility_permission">إذن الوصولية</string>
+    <string name="accessibility_on">مفعّل ✓</string>
+    <string name="accessibility_off">مطلوب لعرض Island، اضغط للتفعيل</string>
+    <string name="battery_whitelist">استثناء توفير البطارية</string>
+    <string name="battery_whitelist_sub">حتى تبقى كبسولة Island تعمل في الخلفية</string>
+    <string name="on">مفعّل</string>
+    <string name="off">غير مفعّل</string>
+    <string name="preview">معاينة</string>
+    <string name="enable_accessibility_first">فعّل إذن الوصولية أولاً من صفحة Island</string>
+    <string name="enable_island">تفعيل Island Folder</string>
+    <string name="enable_island_sub">إظهار كبسولة قرب الكاميرا، اضغط للفتح</string>
+    <string name="vibrate_on_touch">اهتزاز عند اللمس</string>
+    <string name="vibrate_on_touch_sub">اهتزاز لمسي عند لمس Island</string>
+    <string name="island_style">نمط Island</string>
+    <string name="island_color">لون Island</string>
+    <string name="island_width">عرض Island</string>
+    <string name="island_height">ارتفاع Island</string>
+    <string name="corner_radius">نصف قطر الزوايا</string>
+    <string name="horizontal_offset">إزاحة أفقية</string>
+    <string name="vertical_offset">إزاحة رأسية</string>
+    <string name="folder_style">نمط المجلد</string>
+    <string name="folder_items">عناصر المجلد</string>
+    <string name="folder_items_sub">العناصر داخل المجلد: %1$d</string>
+    <string name="folder_bg">خلفية المجلد</string>
+    <string name="show_item_names">إظهار اسم العنصر</string>
+    <string name="show_add_button">زر إضافة تطبيقات</string>
+    <string name="show_add_button_sub">مربع ＋ داخل المجلد للتحكم به بسرعة</string>
+    <string name="folder_width">عرض المجلد</string>
+    <string name="folder_height">ارتفاع المجلد</string>
+    <string name="folder_spacing">تباعد المجلد</string>
+    <string name="scroll_mode">وضع التمرير</string>
+    <string name="pages_vertical">صفحات رأسية</string>
+    <string name="pages_horizontal">صفحات أفقية</string>
+    <string name="folder_rows">صفوف المجلد</string>
+    <string name="folder_cols">أعمدة المجلد</string>
+    <string name="icon_size">حجم الأيقونة</string>
+    <string name="templates_hint">اختر قالباً ثم حدّد الوجهة: Island أو أحد ويدجتاتك.</string>
+    <string name="apply">تطبيق</string>
+    <string name="apply_to">تطبيق على</string>
+    <string name="applied">تم التطبيق</string>
+    <string name="tpl_dark">داكن</string>
+    <string name="tpl_glass">زجاجي</string>
+    <string name="tpl_purple">بنفسجي</string>
+    <string name="tpl_light">فاتح</string>
+    <string name="tpl_neon">نيون</string>
+    <string name="tpl_red">أحمر</string>
+    <string name="shortcuts_hint">أضف اختصارات النظام (الواي فاي، البلوتوث...) إلى مجلد Island أو إلى ويدجت.</string>
+    <string name="add">إضافة</string>
+    <string name="add_to">إضافة إلى</string>
+    <string name="added">تمت الإضافة</string>
+    <string name="reset_island">إعادة ضبط Island</string>
+    <string name="reset_island_sub">يعيد نمط الكبسولة والمجلد للافتراضي (العناصر تبقى)</string>
+    <string name="reset_island_confirm">إعادة ضبط نمط Island؟</string>
+    <string name="about">حول</string>
+    <string name="island_service_desc">يرسم كبسولة Island قرب الكاميرا لفتح مجلد التطبيقات. لا يقرأ أي محتوى من الشاشة.</string>
+
+    <!-- الإيماءات -->
+    <string name="gestures">الإيماءات</string>
+    <string name="g_swipe_up">سحب لأعلى</string>
+    <string name="g_swipe_down">سحب لأسفل</string>
+    <string name="g_double">نقر مزدوج</string>
+    <string name="g_none">بلا إجراء</string>
+    <string name="g_popup">فتح النافذة المنبثقة</string>
+    <string name="g_popup_of">فتح منبثق: %1$s</string>
+    <string name="g_popup_choose">فتح نافذة منبثقة…</string>
+    <string name="g_app">تشغيل تطبيق…</string>
+    <string name="g_shortcut">تشغيل اختصار…</string>
+    <string name="gestures_top_level_only">الإيماءات للعناصر المباشرة فقط، وليست للتطبيقات داخل مجلد.</string>
+    <string name="island_gestures">إيماءات Island</string>
+    <string name="island_gestures_note">النقر على الكبسولة يفتح/يغلق اللوحة. السحب لأعلى يغلقها ما لم تعيّن إجراءً آخر.</string>
+    <string name="stacked_view">عرض مكدّس</string>
+    <string name="stacked_view_sub">كل صفحة بطاقة فوق الأخرى</string>
+</resources>

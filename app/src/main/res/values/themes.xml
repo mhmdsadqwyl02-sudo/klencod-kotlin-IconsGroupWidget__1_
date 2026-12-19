@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_bg">#241A4E</color>
+
+    <!-- شاشات كاملة داكنة (اختيار التطبيقات، الرئيسية) -->
+    <style name="Theme.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorAccent">#3D7BFF</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+
+    <!-- نافذة إعدادات شفافة بلا تعتيم: يبقى الويدجت ظاهراً خلفها أثناء التعديل -->
+    <style name="Theme.Edit" parent="android:Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:backgroundDimAmount">0</item>
+        <item name="android:colorAccent">#D0BCFF</item>
+    </style>
+
+    <!-- نافذة مجلد منبثقة عائمة داكنة -->
+    <style name="Theme.Popup" parent="android:Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimAmount">0.45</item>
+        <item name="android:colorAccent">#3D7BFF</item>
+    </style>
+</resources>

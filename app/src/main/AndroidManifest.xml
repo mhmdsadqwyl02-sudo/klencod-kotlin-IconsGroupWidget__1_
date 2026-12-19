@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- اهتزاز خفيف عند لمس Island -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- طلب استثناء التطبيق من توفير البطارية حتى تبقى كبسولة Island تعمل -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- للسماح برؤية التطبيقات القابلة للتشغيل بدون صلاحية QUERY_ALL_PACKAGES -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Dark">
+
+        <!-- شاشة رئيسية بسيطة تشرح طريقة الاستخدام -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ويدجت 1: مجموعة الأيقونات (شبكة 4x4) -->
+        <receiver
+            android:name=".GridWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_grid_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_grid_info" />
+        </receiver>
+
+        <!-- ويدجت 2: مجلد تطبيقات (2x2) يفتح نافذة منبثقة -->
+        <receiver
+            android:name=".FolderWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_folder_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_folder_info" />
+        </receiver>
+
+        <!-- شاشة الإعدادات: تُفتح عند إضافة الويدجت وعند الضغط المطول (إعدادات الويدجت) -->
+        <activity
+            android:name=".ConfigActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Edit">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+
+        <!-- اختيار التطبيقات + إنشاء مجلد -->
+        <activity
+            android:name=".PickAppsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- النافذة المنبثقة للمجلد -->
+        <activity
+            android:name=".FolderPopupActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.Popup" />
+
+        <!-- وسيط شفاف: يشغّل التطبيق أو يفتح نافذة المجلد عند الضغط على أيقونة -->
+        <activity
+            android:name=".ClickActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+
+        <!-- قائمة الضغط المطول على أيقونة: إعادة تسمية / إزالة / إضافة -->
+        <activity
+            android:name=".EditItemActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.Edit" />
+
+        <!-- Island: كبسولة قرب الكاميرا (خدمة وصولية، تُفعَّل من إعدادات الوصولية) -->
+        <service
+            android:name=".IslandService"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/island_accessibility" />
+        </service>
+
+        <service
+            android:name=".GridService"
+            android:exported="false"
+            android:permission="android.permission.BIND_REMOTEVIEWS" />
+    </application>
+</manifest>

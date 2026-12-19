@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="240dp" android:height="240dp" android:viewportWidth="240" android:viewportHeight="240">
+    <path android:fillColor="#FF1C1C1E" android:pathData="M36,0 H204 A36,36 0 0 1 240,36 V204 A36,36 0 0 1 204,240 H36 A36,36 0 0 1 0,204 V36 A36,36 0 0 1 36,0 Z"/>
+    <path android:fillColor="#F5A623" android:pathData="M10,30 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#7B61FF" android:pathData="M70,30 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#FF3B5C" android:pathData="M130,30 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#1DA1F2" android:pathData="M190,30 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#25D366" android:pathData="M10,90 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#E1306C" android:pathData="M70,90 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M130,90 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#FFC107" android:pathData="M190,90 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#00BCD4" android:pathData="M10,150 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#8BC34A" android:pathData="M70,150 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#FF7043" android:pathData="M130,150 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#9C27B0" android:pathData="M190,150 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#3F51B5" android:pathData="M10,210 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#009688" android:pathData="M70,210 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#FFEB3B" android:pathData="M130,210 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+    <path android:fillColor="#607D8B" android:pathData="M190,210 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"/>
+</vector>

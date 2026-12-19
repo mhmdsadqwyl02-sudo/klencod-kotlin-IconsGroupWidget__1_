@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: معاينة حيّة، حجم 4x4، و«إعدادات الويدجت» عند الضغط المطول -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:configure="com.iconsgroup.widget.ConfigActivity"
+    android:description="@string/widget_grid_desc"
+    android:initialLayout="@layout/widget_grid"
+    android:minWidth="250dp"
+    android:minHeight="250dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="110dp"
+    android:previewImage="@drawable/preview_grid"
+    android:previewLayout="@layout/preview_grid"
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="4"
+    android:targetCellHeight="4"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen"
+    android:widgetFeatures="reconfigurable" />
